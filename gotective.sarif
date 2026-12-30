@@ -63,6 +63,27 @@
           "ruleIndex": 1,
           "level": "error",
           "message": {
+            "text": "package \"internal/jobs\" imports \"internal/api\", which matches the forbidden \"internal/api\""
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "internal/jobs/jobs.go"
+                },
+                "region": {
+                  "startLine": 5,
+                  "startColumn": 2
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "no-api-import",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
             "text": "package \"internal/store\" imports \"internal/api\", which matches the forbidden \"internal/api\""
           },
           "locations": [
