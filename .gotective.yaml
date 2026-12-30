@@ -1,0 +1,11 @@
+version: 1
+rules:
+  - id: no-api-import
+    type: forbid
+    from: "internal/**"
+    to: ["internal/api"]
+
+  - id: fan-out
+    type: max-fan-out
+    max: 1
+    severity: warning

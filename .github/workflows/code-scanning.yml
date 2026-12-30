@@ -1,0 +1,20 @@
+name: code scanning
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  security-events: write # to upload the alerts
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: github/codeql-action/upload-sarif@v4
+        with:
+          sarif_file: gotective.sarif
